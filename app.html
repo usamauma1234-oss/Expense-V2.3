@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expenses</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="theme-color" content="#176b50">
+<style>html,body{margin:0;height:100%}iframe{border:0;width:100%;height:100%;display:block}</style>
+</head>
+<body>
+<!-- Replace the text inside the quotes with your Apps Script link ending in /exec -->
+<iframe id="f" allow="clipboard-write" title="Household Expense Tracker"></iframe>
+<script>
+const APP = "https://script.google.com/macros/s/AKfycbwXK6yxo0zxPShHAju1o3Mn78BDpjFF57NYv-42JmV7_QLPm6KmjTYKkTu0VoMv2NFJ/exec"; // your Apps Script link ending in /exec
+document.getElementById("f").src = APP + location.search; // passes invite links through
+</script>
+</body>
+</html>
